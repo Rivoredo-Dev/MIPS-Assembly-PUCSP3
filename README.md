@@ -1,29 +1,24 @@
-# 🕹️ MIPS Assembly - Fundamentos (PUC-SP)
+# MIPS Assembly - Parte 3 (PUC-SP)
 
-Este repositório contém os exercícios iniciais de programação em linguagem Assembly (Arquitetura MIPS) desenvolvidos para a disciplina de arquitetura de computadores na PUC-SP.
+Terceira lista de exercícios em Assembly MIPS da disciplina de Arquitetura de Computadores da PUC-SP (março de 2026). Aqui os programas já conversam com o usuário: leem números do teclado com *syscalls* e usam desvios e laços.
 
-### 🚀 Exercícios Inclusos
+## Exercícios
+- **`ex1.asm` (Classificação de radiação):** lê um valor e classifica em Tipo 1 (até 30), Tipo 2 (até 79) ou Tipo 3 (acima de 79). O resultado fica em `$t5`.
+- **`ex2.asm` (Número primo):** lê um inteiro maior que 1 e mostra se ele é primo.
+- **`ex3.asm` (MDC):** lê A e B e calcula o máximo divisor comum pelo algoritmo de Euclides. O resultado fica em `$t5`.
 
-O projeto aborda a lógica de baixo nível através de três scripts principais:
+## Conceitos
+- Seção `.data` com mensagens (`.asciiz`).
+- *Syscalls* para imprimir texto, ler inteiros e encerrar o programa.
+- Desvios condicionais (`ble`, `beq`) e laços com `j`.
+- Resto da divisão com `rem`.
 
-* **`ex1.asm` (Operações Básicas):** Foco em movimentação de dados entre registradores e operações aritméticas fundamentais.
-* **`ex2.asm` (Estruturas de Decisão):** Implementação de desvios condicionais (*branches*) para execução de lógicas simples.
-* **`ex3.asm` (Laços e Repetição):** Uso de instruções de salto (`j`, `beq`, `bne`) para criação de loops e contadores.
-
-### 🛠️ Conceitos Técnicos
-* Manipulação de registradores (`$s`, `$t`, `$v`, `$a`).
-* Uso de chamadas de sistema (*syscalls*) para impressão de resultados.
-* Ciclo de instrução e fluxo de execução em baixo nível.
-
-### 🏁 Como Executar
-
-Para rodar os exercícios, utilize o simulador **MARS**:
-
-1.  **Download:** Baixe o simulador oficial aqui: [MARS v4.5](https://github.com/dpetersanderson/MARS/releases/tag/v.4.5).
-2.  **Abrir Arquivo:** No MARS, vá em `File > Open` e escolha o arquivo desejado.
-3.  **Montar (Assemble):** Clique no ícone da **Engrenagem** (ou pressione F3).
-4.  **Executar:** Clique no ícone de **Play** verde para rodar o código. 
-    * *Dica:* Você pode ajustar a velocidade de simulação no controle deslizante superior para observar os registradores mudando em tempo real.
+## Como executar
+Use o simulador **MARS** ([download do MARS 4.5](https://github.com/dpetersanderson/MARS/releases/tag/v.4.5)):
+1. Abra o MARS e vá em `File > Open`.
+2. Escolha um dos arquivos `.asm`.
+3. Clique na engrenagem (Assemble) ou aperte F3.
+4. Clique no Play verde e digite os valores pedidos.
 
 ---
-*Desenvolvido por: Guilherme Rivoredo*
+*Exercícios feitos em grupo: Guilherme Rivoredo, João Lucas de Lima Souza e Pedro Chagas.*
